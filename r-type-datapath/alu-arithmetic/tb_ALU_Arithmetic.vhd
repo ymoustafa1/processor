@@ -16,18 +16,18 @@ begin
         stim: process
         begin
             data1 <= x"00000001"; data2 <= x"00000001"; 
-            aluop <= "0010"; wait for 10 ns; -- add
-            aluop <= "0110"; wait for 10 ns; -- sub
-            aluop <= "0111"; wait for 10 ns; -- slt
+            aluop <= "0010"; wait for 100 ns; -- add
+            aluop <= "0110"; wait for 100 ns; -- sub
+            aluop <= "0111"; wait for 100 ns; -- slt
             data1<= x"0000000F"; data2<= x"0000000A"; 
-            aluop <= "0010"; wait for 10 ns; -- add
-            aluop <= "0110"; wait for 10 ns; -- sub
-            aluop <= "0111"; wait for 10 ns; -- slt
+            aluop <= "0010"; wait for 100 ns; -- add
+            aluop <= "0110"; wait for 100 ns; -- sub
+            aluop <= "0111"; wait for 100 ns; -- slt
             data1 <= x"0000000A"; data2<= x"0000000F";
-            aluop <= "0010"; wait for 10 ns; -- add
-            aluop <= "0110"; wait for 10 ns; -- sub
-            aluop <= "0111"; wait for 10 ns; -- slt
-            aluop <= "0000"; wait for 10 ns; -- default
+            aluop <= "0010"; wait for 100 ns; -- add
+            aluop <= "0110"; wait for 100 ns; -- sub
+            aluop <= "0111"; wait for 100 ns; -- slt
+            aluop <= "0000"; wait for 100 ns; -- default
             wait;
         end process stim;
 end architecture;
